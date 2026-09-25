@@ -1,0 +1,188 @@
+@import "tailwindcss";
+@import "@fontsource/sansation/300.css";
+@import "@fontsource/sansation/400.css";
+@import "@fontsource/sansation/700.css";
+
+@layer base {
+  :root {
+    --font-sans: 'Sansation', system-ui, -apple-system, sans-serif;
+    --font-arabic: 'HS Almaha', 'Hs Almaha', var(--font-arabic-fallback, 'Tajawal'), system-ui, -apple-system, sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: #05020e;
+    background-image: 
+      radial-gradient(circle at 50% 0%, rgba(62, 12, 101, 0.45) 0%, rgba(5, 2, 14, 0.95) 75%),
+      linear-gradient(to bottom, #05020e, #1a062c, #05020e);
+    background-attachment: fixed;
+    color: #ffffff;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+}
+
+.font-sans {
+  font-family: var(--font-sans), 'Sansation', system-ui, -apple-system, sans-serif;
+}
+
+.font-arabic {
+  font-family: 'HS Almaha', 'Hs Almaha', var(--font-arabic-fallback, 'Tajawal'), system-ui, -apple-system, sans-serif;
+}
+
+/* Decorative subtle underline used in hero and section headers */
+.line-style {
+  height: 1px;
+  width: 112px;
+  background-color: #96246ca4;
+}
+
+/* Primary Button with gradient sweep hover */
+.btn-primary {
+  background: linear-gradient(135deg, #5B2188 0%, #9E468F 50%, #5B2188 100%);
+  background-size: 180% 100%;
+  background-position: 0% 0%;
+  color: #ffffff;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 20px -2px rgba(158, 70, 143, 0.35);
+}
+
+.btn-primary:hover {
+  background-position: 100% 0%;
+  box-shadow: 0 6px 28px -1px rgba(158, 70, 143, 0.6);
+  transform: translateY(-1px);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+/* Secondary outline button with accent fill on hover */
+.btn-secondary {
+  border: 1px solid #5B2188;
+  background-color: transparent;
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background-color: rgba(91, 33, 136, 0.3);
+  border-color: #9E468F;
+  box-shadow: 0 0 20px -4px rgba(91, 33, 136, 0.4);
+  transform: translateY(-1px);
+}
+
+.btn-secondary:active {
+  transform: translateY(0);
+}
+
+/* Hairline border token */
+.border-hairline {
+  border-color: #ffffff26;
+}
+
+/* Orbit Graphic Animations */
+@keyframes orbit-rotation {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes sun-glow-pulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 
+      0 0 24px rgba(255, 120, 0, 0.7),
+      0 0 50px rgba(255, 60, 0, 0.45),
+      inset 0 0 12px rgba(255, 230, 100, 0.8);
+  }
+  50% {
+    transform: scale(1.06);
+    box-shadow: 
+      0 0 38px rgba(255, 140, 20, 0.9),
+      0 0 80px rgba(255, 80, 0, 0.65),
+      inset 0 0 18px rgba(255, 255, 150, 0.95);
+  }
+}
+
+@keyframes wa-glow-pulse {
+  0%, 100% {
+    box-shadow: 0 0 16px rgba(37, 211, 102, 0.55), 0 4px 20px rgba(0, 0, 0, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 32px rgba(37, 211, 102, 0.85), 0 6px 25px rgba(0, 0, 0, 0.5);
+  }
+}
+
+.animate-orbit {
+  animation: orbit-rotation 22s linear infinite;
+}
+
+.animate-sun-pulse {
+  animation: sun-glow-pulse 4.5s ease-in-out infinite;
+}
+
+.animate-wa-pulse {
+  animation: wa-glow-pulse 3s ease-in-out infinite;
+}
+
+/* Respect user's motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .animate-orbit {
+    animation: none !important;
+  }
+  .animate-sun-pulse {
+    animation: none !important;
+  }
+  .animate-wa-pulse {
+    animation: none !important;
+  }
+}
+
+/* Remove scroll bar in mobile view */
+@media (max-width: 768px) {
+  html,
+  body,
+  * {
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+  }
+
+  ::-webkit-scrollbar,
+  *::-webkit-scrollbar,
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+    background: transparent !important;
+  }
+}
+
+/* Reusable utility class to hide scroll bar on any element */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

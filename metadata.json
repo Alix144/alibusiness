@@ -1,0 +1,6 @@
+{
+  "name": "Student Portfolio Studio",
+  "description": "Bilingual marketing website for student portfolio design and development services, featuring modern space theme aesthetics and package offerings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

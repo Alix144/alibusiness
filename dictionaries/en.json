@@ -1,0 +1,159 @@
+{
+  "meta": {
+    "title": "Ali Youssef | Modern Portfolios for Students",
+    "description": "Show your creativity to the world with a modern, high-performance portfolio website built specifically for students."
+  },
+  "nav": {
+    "brand": "Ali Youssef",
+    "home": "Home",
+    "work": "Recent Work",
+    "packages": "Packages",
+    "contact": "Contact",
+    "orderNow": "Order Your Website",
+    "switchLocale": "العربية",
+    "localeCode": "ar",
+    "currentLocale": "English"
+  },
+  "hero": {
+    "badge": "Custom Portfolios for Students",
+    "headline": "Show your creativity to the world with a modern portfolio website",
+    "subheadline": "Stand out to top recruiters and secure dream internships and graduate roles with a custom-engineered portfolio built to showcase your true potential.",
+    "primaryCta": "Order Your Website",
+    "secondaryCta": "Show My Work",
+    "stats": [
+      { "value": "Payment", "label": "After Development" },
+      { "value": "100%", "label": "Student Budget Friendly" },
+      { "value": "2x", "label": "More Recruiter Responses" }
+    ]
+  },
+  "work": {
+    "title": "Recent Work",
+    "subtitle": "Explore handcrafted student portfolios across tech, engineering, architecture, design, and business.",
+    "viewProject": "View Project",
+    "livePreview": "Preview Showcase",
+    "closeModal": "Close",
+    "clientMajor": "Major / Discipline",
+    "keyFeatures": "Key Highlights",
+    "projects": [
+      {
+        "id": "project-1",
+        "title": "Omar Al-Fassi",
+        "role": "AI & Computer Science Graduate",
+        "category": "Computer Science",
+        "image": "https://picsum.photos/seed/portfolio-cs-ai/800/1080",
+        "description": "Interactive terminal view, machine learning model demonstrations, GitHub integration, and published research papers.",
+        "tags": ["Next.js", "PyTorch", "Tailwind CSS", "WebGL"],
+        "highlights": ["Interactive 3D model visualizer", "Automated research paper citations", "Recruiter quick-read resume mode"]
+      },
+      {
+        "id": "project-2",
+        "title": "Maya Chen",
+        "role": "Product & Interaction Designer",
+        "category": "Design & UI/UX",
+        "image": "https://picsum.photos/seed/portfolio-designer-ux/800/1150",
+        "description": "Deep-dive case studies showcasing user journey maps, wireframes, Figma prototypes, and micro-interaction recordings.",
+        "tags": ["Figma", "Design Systems", "Prototyping", "Case Studies"],
+        "highlights": ["Interactive prototype iframe embed", "Design token architecture display", "Figma-to-code case breakdown"]
+      },
+      {
+        "id": "project-3",
+        "title": "Karim Mansour",
+        "role": "Architecture & Spatial Design",
+        "category": "Architecture",
+        "image": "https://picsum.photos/seed/portfolio-architect-3d/800/1000",
+        "description": "High-resolution architectural renders, parametric blueprints, environmental impact studies, and spatial project galleries.",
+        "tags": ["Rhino", "Revit", "3D Rendering", "Parametric"],
+        "highlights": ["Split-screen before/after slider", "High-res blueprint lightbox zoom", "Full project PDF export"]
+      },
+      {
+        "id": "project-4",
+        "title": "Sarah Jenkins",
+        "role": "Finance & Quantitative Economics",
+        "category": "Business & Finance",
+        "image": "https://picsum.photos/seed/portfolio-finance-econ/800/1120",
+        "description": "Financial modeling dashboards, econometric forecasting writeups, investment pitch decks, and Bloomberg credential showcase.",
+        "tags": ["Python", "Financial Modeling", "Data Analytics", "Tableau"],
+        "highlights": ["Interactive financial valuation charts", "Equity pitch deck viewer", "Verified credential badges"]
+      },
+      {
+        "id": "project-5",
+        "title": "Tariq El-Sayed",
+        "role": "Biomedical Engineering & Biotech",
+        "category": "Engineering",
+        "image": "https://picsum.photos/seed/portfolio-biomedical-tech/800/1050",
+        "description": "Prosthetic device hardware prototypes, laboratory research methodologies, medical sensor data, and patent filings.",
+        "tags": ["SolidWorks", "MATLAB", "Biomechanics", "Sensors"],
+        "highlights": ["3D hardware exploded views", "Peer-reviewed publication links", "Lab experiment timeline"]
+      },
+      {
+        "id": "project-6",
+        "title": "Elena Rostova",
+        "role": "3D Motion Artist & Animator",
+        "category": "Creative Media",
+        "image": "https://picsum.photos/seed/portfolio-motion-3d/800/1180",
+        "description": "Vibrant showreel player, Unreal Engine 5 environments, character rigging studies, and cinematic lighting breakdowns.",
+        "tags": ["Blender", "Unreal Engine 5", "Cinema 4D", "After Effects"],
+        "highlights": ["4K video showreel integration", "Lighting pass breakdown slider", "Direct client commission booking"]
+      }
+    ]
+  },
+  "packages": {
+    "title": "Tailored Website Packages",
+    "subtitle": "Choose the package that matches your professional journey.",
+    "currency": "KD",
+    "deliveryLabel": "Delivery",
+    "popularBadge": "Most Popular",
+    "orderPackage": "Order Package",
+    "items": [
+      {
+        "id": "package-a",
+        "name": "Package A",
+        "badge": "",
+        "price": "20",
+        "period": "one-time payment",
+        "description": "Essential fast-loading custom portfolio website for showcasing your projects and skills.",
+        "delivery": "",
+        "features": [
+          "No dashboard (static site)",
+          "5 free edits",
+          "Free 1-year hosting and domain",
+          "Bug fixes included (if found)"
+        ]
+      },
+      {
+        "id": "package-b",
+        "name": "Package B",
+        "badge": "",
+        "price": "30",
+        "period": "one-time payment",
+        "description": "Dynamic editable portfolio with custom content management dashboard and verified recruiter badge.",
+        "delivery": "",
+        "features": [
+          "Dashboard included (client can edit content directly)",
+          "10 free edits",
+          "Free 1-year hosting and domain",
+          "Bug fixes included (if found)",
+          "\"Last Updated\" badge on the live portfolio, shown to recruiters"
+        ]
+      }
+    ]
+  },
+  "cta": {
+    "headline": "Ready to launch your portfolio?",
+    "subheadline": "Don't let your hard work remain buried in a generic resume PDF. Connect with us directly on WhatsApp to get your portfolio built.",
+    "primary": "Contact Us on WhatsApp",
+    "secondary": "Explore Packages"
+  },
+  "whatsapp": {
+    "tooltip": "Message us on WhatsApp",
+    "online": "Online | Quick Response",
+    "defaultMessage": "Hello! I'm a student interested in ordering a portfolio website."
+  },
+  "footer": {
+    "tagline": "Crafting stellar, recruiter-ready portfolio websites for students worldwide.",
+    "quickLinks": "Quick Navigation",
+    "social": "Connect",
+    "rights": "All rights reserved.",
+    "studentNote": "Engineered with passion for students & future leaders."
+  }
+}
