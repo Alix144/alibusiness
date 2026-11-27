@@ -39,7 +39,7 @@ export function Footer({ locale, dict }: FooterProps) {
               className="inline-flex items-center gap-2.5 mb-4 group"
             >
               <Image
-                src="https://ivory-cat-787618.hostingersite.com/wp-content/uploads/2026/09/logo.png"
+                src="https://ik.imagekit.io/imgy4/Images%20used%20in%20websites/logo.png"
                 alt={dict.brand}
                 width={36}
                 height={36}
@@ -112,7 +112,7 @@ export function Footer({ locale, dict }: FooterProps) {
               <Instagram className="w-5 h-5" />
             </a>
             <a
-              href="https://wa.me/1234567890"
+              href="https://wa.me/96569954663"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="WhatsApp"
@@ -120,7 +120,7 @@ export function Footer({ locale, dict }: FooterProps) {
             >
               <div className="relative w-5 h-5">
                 <Image
-                  src="https://ivory-cat-787618.hostingersite.com/wp-content/uploads/2026/09/whatsapp-2-e1790340052637.png"
+                  src="https://ik.imagekit.io/imgy4/Images%20used%20in%20websites/whatsapp%20(4).png?updatedAt=1793486598220"
                   alt="WhatsApp"
                   fill
                   className="object-contain"

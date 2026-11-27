@@ -19,14 +19,14 @@ interface CTASectionProps {
 export function CTASection({
   locale,
   dict,
-  phoneNumber = '1234567890',
+  phoneNumber = '96569954663',
 }: CTASectionProps) {
   const isRtl = locale === 'ar';
   const defaultMsg =
     locale === 'ar'
       ? 'مرحباً! أود الاستفسار عن بناء موقع بورتفوليو مخصص.'
       : 'Hello! I would like to inquire about building a custom student portfolio.';
-  const waUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(defaultMsg)}`;
+  const waUrl = `https://api.whatsapp.com/send?phone=${phoneNumber}&text=${encodeURIComponent(defaultMsg)}`;
 
   return (
     <section id="contact" className="relative py-20 sm:py-28 overflow-hidden">
@@ -73,7 +73,7 @@ export function CTASection({
           >
             <div className="relative w-5 h-5 shrink-0">
               <Image
-                src="https://ivory-cat-787618.hostingersite.com/wp-content/uploads/2026/09/whatsapp-2-e1790340052637.png"
+                src="https://ik.imagekit.io/imgy4/Images%20used%20in%20websites/whatsapp%20(4).png?updatedAt=1793486598220"
                 alt="WhatsApp"
                 fill
                 className="object-contain"

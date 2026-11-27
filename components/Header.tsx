@@ -73,7 +73,7 @@ export function Header({ locale, dict }: HeaderProps) {
             className="flex items-center gap-2.5 group focus:outline-hidden"
           >
             <Image
-              src="https://ivory-cat-787618.hostingersite.com/wp-content/uploads/2026/09/logo.png"
+              src="https://ik.imagekit.io/imgy4/Images%20used%20in%20websites/logo.png"
               alt={dict.brand}
               width={36}
               height={36}
@@ -145,7 +145,7 @@ export function Header({ locale, dict }: HeaderProps) {
       {/* Mobile Slide-in Drawer & Backdrop with Smooth Animation */}
       <AnimatePresence>
         {mobileMenuOpen && (
-          <div className="fixed inset-0 z-40 md:hidden">
+          <div className="fixed inset-0 z-[70] md:hidden">
             {/* Backdrop Fade */}
             <motion.div
               id="mobile-menu-backdrop"
@@ -169,7 +169,7 @@ export function Header({ locale, dict }: HeaderProps) {
                 stiffness: 260,
                 mass: 0.85,
               }}
-              className={`fixed top-0 bottom-0 z-50 w-72 max-w-[85vw] bg-[#0c041d] border-[#ffffff1f] p-6 flex flex-col justify-between shadow-2xl ${
+              className={`fixed top-0 bottom-0 z-[70] w-72 max-w-[85vw] bg-[#0c041d] border-[#ffffff1f] p-6 flex flex-col justify-between shadow-2xl ${
                 isRtl
                   ? 'left-0 border-r border-hairline'
                   : 'right-0 border-l border-hairline'
@@ -180,7 +180,7 @@ export function Header({ locale, dict }: HeaderProps) {
                 <div className="flex items-center justify-between pb-6 border-b border-white/10">
                   <div className="flex items-center gap-2.5">
                     <Image
-                      src="https://ivory-cat-787618.hostingersite.com/wp-content/uploads/2026/09/logo.png"
+                      src="https://ik.imagekit.io/imgy4/Images%20used%20in%20websites/logo.png"
                       alt={dict.brand}
                       width={28}
                       height={28}

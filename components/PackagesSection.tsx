@@ -12,6 +12,7 @@ interface PackageItem {
   period: string;
   description: string;
   delivery: string;
+  whatsappMessage?: string;
   features: string[];
 }
 
@@ -26,18 +27,23 @@ interface PackagesSectionProps {
     orderPackage: string;
     items: PackageItem[];
   };
+  phoneNumber?: string;
 }
 
-export function PackagesSection({ locale, dict }: PackagesSectionProps) {
+export function PackagesSection({
+  locale,
+  dict,
+  phoneNumber = '96569954663',
+}: PackagesSectionProps) {
   const isRtl = locale === 'ar';
 
-  const handleOrder = (pkg: PackageItem) => {
-    const defaultMsg =
-      locale === 'ar'
-        ? `مرحباً! أود طلب "${pkg.name}" لبورتفوليو موقعي الطلابي.`
-        : `Hello! I would like to order "${pkg.name}" for my student portfolio website.`;
-    const waUrl = `https://wa.me/1234567890?text=${encodeURIComponent(defaultMsg)}`;
-    window.open(waUrl, '_blank', 'noopener,noreferrer');
+  const getWhatsAppUrl = (pkg: PackageItem) => {
+    const fallbackMsg =
+      pkg.id === 'package-b' || pkg.id === 'pro'
+        ? "Hi👋 I'd like to order Package B (30 KD), the portfolio with the editing dashboard. What do you need from me to get started?"
+        : "Hi👋 I'd like to order Package A (20 KD) for my portfolio website. What do you need from me to get started?";
+    const message = pkg.whatsappMessage || fallbackMsg;
+    return `https://api.whatsapp.com/send?phone=${phoneNumber}&text=${encodeURIComponent(message)}`;
   };
 
   return (
@@ -157,9 +163,11 @@ export function PackagesSection({ locale, dict }: PackagesSectionProps) {
 
                 {/* Call to action button */}
                 <div className="mt-8 pt-6 border-t border-white/10">
-                  <button
-                    type="button"
-                    onClick={() => handleOrder(pkg)}
+                  <a
+                    id={`order-${pkg.id}-btn`}
+                    href={getWhatsAppUrl(pkg)}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className={`w-full py-3.5 rounded-full text-sm font-semibold flex items-center justify-center gap-2 cursor-pointer transition-all ${
                       isPro ? 'btn-primary' : 'btn-secondary'
                     }`}
@@ -168,7 +176,7 @@ export function PackagesSection({ locale, dict }: PackagesSectionProps) {
                     <ArrowRight
                       className={`w-4 h-4 ${isRtl ? 'rotate-180' : ''}`}
                     />
-                  </button>
+                  </a>
                 </div>
               </div>
             );

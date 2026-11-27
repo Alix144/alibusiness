@@ -17,11 +17,11 @@ interface WhatsAppButtonProps {
 export function WhatsAppButton({
   locale,
   dict,
-  phoneNumber = '1234567890',
+  phoneNumber = '96569954663',
 }: WhatsAppButtonProps) {
   const isRtl = locale === 'ar';
   const encodedMsg = encodeURIComponent(dict.defaultMessage);
-  const waUrl = `https://wa.me/${phoneNumber}?text=${encodedMsg}`;
+  const waUrl = `https://api.whatsapp.com/send?phone=${phoneNumber}&text=${encodedMsg}`;
 
   return (
     <div
@@ -41,7 +41,7 @@ export function WhatsAppButton({
         {/* Custom WhatsApp Image Icon */}
         <div className="relative w-8 h-8 sm:w-9 sm:h-9">
           <Image
-            src="https://ivory-cat-787618.hostingersite.com/wp-content/uploads/2026/09/whatsapp-2-e1790340052637.png"
+            src="https://ik.imagekit.io/imgy4/Images%20used%20in%20websites/whatsapp%20(4).png?updatedAt=1793486598220"
             alt="WhatsApp"
             fill
             className="object-contain"
